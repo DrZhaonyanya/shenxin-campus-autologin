@@ -1,0 +1,16 @@
+credentials*.json
+!credentials.example.json
+.env*
+*.log
+*.tar
+*.gz
+*.zip
+*.har
+*.pem
+*.key
+*cookie*
+*storage_state*
+playwright/.auth/
+__pycache__/
+.venv/
+*.pyc
